@@ -29,7 +29,7 @@
 
           src = self;
 
-          vendorHash = "sha256-SL1GwiuEVv48j7etBDehxgxm2YW/uXsy63JNE9Rx7Yg=";
+          vendorHash = "sha256-fQGVq4Ed2wKpcIRWeAvXApkUZRlf/hDf7/Tv4z7mO8M=";
 
           subPackages = [ "." ];
           ldflags = [ "-s" "-w" ];
