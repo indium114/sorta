@@ -3,7 +3,7 @@ module github.com/indium114/sorta
 go 1.25.5
 
 require (
-	github.com/charmbracelet/fang v1.0.0
+	github.com/charmbracelet/fang v1.0.1
 	github.com/charmbracelet/log v1.0.1
 	github.com/spf13/cobra v1.10.2
 )
